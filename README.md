@@ -4,7 +4,7 @@ Dashboard de análisis del mercado laboral SSOMA (Seguridad, Salud Ocupacional y
 
 Los datos fueron recolectados mediante web scraping y procesados con técnicas de NLP para identificar qué certificaciones, software, normativa, competencias y años de experiencia exige realmente el mercado.
 
-**[Ver dashboard en vivo →](#)** *(actualiza este enlace si lo despliegas en Streamlit Community Cloud)*
+**[Ver dashboard en vivo →](https://scraper-ofertas-hse-hseq-app-appma-data-ieljesqrrpkzkpe5eoibxw.streamlit.app)**
 
 ## Capturas del dashboard
 
